@@ -1,0 +1,31 @@
+.item{
+    cursor: pointer;
+    margin-left: 20px;
+    font-size: 24px;
+    text-decoration: none;
+    color: aquamarine;
+
+}
+
+.item-2{
+    cursor: pointer;
+    margin-left: 20px;
+    font-size: 24px;
+    text-decoration: none;
+    color: blueviolet;
+
+}
+
+.item-3{
+    cursor: pointer;
+    margin-left: 20px;
+    font-size: 24px;
+    text-decoration: none;
+    color: aqua;
+
+}
+
+.item:hover{
+    background-color: red;
+
+}

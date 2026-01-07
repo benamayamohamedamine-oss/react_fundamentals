@@ -1,0 +1,2 @@
+npm i npx -g
+npm create-react-app 
