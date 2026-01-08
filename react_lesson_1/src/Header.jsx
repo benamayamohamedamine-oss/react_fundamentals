@@ -1,4 +1,4 @@
-import FAQ from "./FAQ"
+import FAQ from "./FAQItem/FAQ"
 function Header()
 {
     return(
